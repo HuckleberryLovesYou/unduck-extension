@@ -25,13 +25,9 @@ A companion browser extension for [Unduck](https://github.com/huckleberrylovesyo
 
 #### Firefox (gecko)
 
-1. Download the latest `.xpi` file from the [Releases page](https://github.com/HuckleberryLovesYou/unduck-extension/releases/latest).
-2. Open about:config in Firefox.
-3. Set `xpinstall.signatures.required` to `false`.
-4. Open `about:addons` in Firefox.
-5. Click the gear icon ⚙️ next to "Manage Your Extensions".
-6. Select **Install Add-on From File...**.
-7. Choose the downloaded `.xpi` file.
+Install directly from [Mozilla Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/unduck-helper/).
+
+For local development or manual installation from the [Releases page](https://github.com/HuckleberryLovesYou/unduck-extension/releases/latest), use Firefox Developer Edition / Nightly (`about:addons` -> **Install Add-on From File...**).
 
 ## Configuration
 
@@ -41,7 +37,7 @@ Click the extension icon in your browser toolbar to open the settings:
 
 ## Privacy
 
-This extension runs **only** on specific supported domains (currently `gemini.google.com`). It does not track your browsing history or collect any personal data. It solely transfers the query from the URL to the page input.
+This extension runs **only** on specific supported domains (`gemini.google.com`, `copilot.microsoft.com`, `docs.timmatheis.com`, and `search.timmatheis.com`). It does not track your browsing history or collect any personal data. It solely transfers the query from the URL to the page input.
 
 ## License
 

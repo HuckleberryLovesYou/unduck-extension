@@ -5,13 +5,6 @@
   "description": "Helper extension for Unduck to autofill searches on sites which don't support it natively.",
   "homepage_url": "https://github.com/HuckleberryLovesYou/unduck-extension",
   "permissions": ["storage"],
-  "host_permissions": [
-    "*://gemini.google.com/app*",
-    "*://docs.timmatheis.com/*",
-    "*://search.timmatheis.com/*",
-    "*://localhost/*",
-    "*://copilot.microsoft.com/*"
-  ],
   "action": {
     "default_popup": "popup.html",
     "default_title": "Unduck Helper Settings"
@@ -19,11 +12,10 @@
   "content_scripts": [
     {
       "matches": [
-        "*://gemini.google.com/app*",
-        "*://docs.timmatheis.com/*",
-        "*://search.timmatheis.com/*",
-        "*://localhost/*",
-        "*://copilot.microsoft.com/*"
+        "https://gemini.google.com/app*",
+        "https://docs.timmatheis.com/*",
+        "https://search.timmatheis.com/*",
+        "https://copilot.microsoft.com/*"
       ],
       "js": ["content.js"],
       "run_at": "document_start"
@@ -35,12 +27,6 @@
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   },
-  "web_accessible_resources": [
-    {
-      "resources": ["icons/icon128.png"],
-      "matches": ["<all_urls>"]
-    }
-  ],
   "chrome_settings_overrides": {
     "search_provider": {
       "name": "Unduck",
